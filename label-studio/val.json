@@ -1,0 +1,1429 @@
+[
+  {
+    "id": 78,
+    "annotations": [
+      {
+        "id": 78,
+        "completed_by": 1,
+        "result": [
+          {
+            "id": "box_0000",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 600,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 67.68245,
+              "y": 72.21815000000001,
+              "width": 7.2757000000000005,
+              "height": 11.0587,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": true,
+        "created_at": "2026-12-01T14:10:41.218288Z",
+        "updated_at": "2026-12-01T14:10:41.218288Z",
+        "draft_created_at": null,
+        "lead_time": null,
+        "prediction": {},
+        "result_count": 0,
+        "unique_id": "a4b41fc1-011c-4a42-a587-918e9bebf6df",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 78,
+        "project": 2,
+        "updated_by": null,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "image": "/data/local-files/?d=dataset/images/val/commons_135294447.jpg",
+      "split": "val",
+      "filename": "commons_135294447.jpg"
+    },
+    "meta": {},
+    "created_at": "2026-12-01T14:10:41.211312Z",
+    "updated_at": "2026-12-01T14:10:41.211312Z",
+    "allow_skip": true,
+    "inner_id": 1,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 2,
+    "updated_by": null,
+    "comment_authors": []
+  },
+  {
+    "id": 79,
+    "annotations": [
+      {
+        "id": 79,
+        "completed_by": 1,
+        "result": [
+          {
+            "id": "box_0000",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 450,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 24.299,
+              "y": 11.51835,
+              "width": 65.4206,
+              "height": 69.1099,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": true,
+        "created_at": "2026-12-01T14:10:41.218288Z",
+        "updated_at": "2026-12-01T14:10:41.218288Z",
+        "draft_created_at": null,
+        "lead_time": null,
+        "prediction": {},
+        "result_count": 0,
+        "unique_id": "e95ea548-d6be-4cfc-bf3e-8aa502793342",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 79,
+        "project": 2,
+        "updated_by": null,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "image": "/data/local-files/?d=dataset/images/val/commons_142656956.jpg",
+      "split": "val",
+      "filename": "commons_142656956.jpg"
+    },
+    "meta": {},
+    "created_at": "2026-12-01T14:10:41.211312Z",
+    "updated_at": "2026-12-01T14:10:41.211312Z",
+    "allow_skip": true,
+    "inner_id": 2,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 2,
+    "updated_by": null,
+    "comment_authors": []
+  },
+  {
+    "id": 80,
+    "annotations": [
+      {
+        "id": 80,
+        "completed_by": 1,
+        "result": [
+          {
+            "id": "box_0000",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 355,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 12.941149999999995,
+              "y": 7.329850000000004,
+              "width": 71.7647,
+              "height": 72.2513,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": true,
+        "created_at": "2026-12-01T14:10:41.218288Z",
+        "updated_at": "2026-12-01T14:10:41.218288Z",
+        "draft_created_at": null,
+        "lead_time": null,
+        "prediction": {},
+        "result_count": 0,
+        "unique_id": "ee54a309-c4ae-4a7b-b294-bd34ed58e79e",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 80,
+        "project": 2,
+        "updated_by": null,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "image": "/data/local-files/?d=dataset/images/val/commons_145163833.jpg",
+      "split": "val",
+      "filename": "commons_145163833.jpg"
+    },
+    "meta": {},
+    "created_at": "2026-12-01T14:10:41.211312Z",
+    "updated_at": "2026-12-01T14:10:41.211312Z",
+    "allow_skip": true,
+    "inner_id": 3,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 2,
+    "updated_by": null,
+    "comment_authors": []
+  },
+  {
+    "id": 81,
+    "annotations": [
+      {
+        "id": 81,
+        "completed_by": 1,
+        "result": [
+          {
+            "id": "box_0000",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 600,
+            "image_rotation": 0,
+            "value": {
+              "x": 5.5360000000000005,
+              "y": 59.7582,
+              "width": 10.2876,
+              "height": 24.725,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          },
+          {
+            "id": "box_0001",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 600,
+            "image_rotation": 0,
+            "value": {
+              "x": 21.61525,
+              "y": 60.84885,
+              "width": 1.0163,
+              "height": 3.3489,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": true,
+        "created_at": "2026-12-01T14:10:41.218288Z",
+        "updated_at": "2026-12-01T14:10:41.218288Z",
+        "draft_created_at": null,
+        "lead_time": null,
+        "prediction": {},
+        "result_count": 0,
+        "unique_id": "61cc6649-3d65-444c-8d8e-047b54b69c28",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 81,
+        "project": 2,
+        "updated_by": null,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "image": "/data/local-files/?d=dataset/images/val/commons_146152300.jpg",
+      "split": "val",
+      "filename": "commons_146152300.jpg"
+    },
+    "meta": {},
+    "created_at": "2026-12-01T14:10:41.211312Z",
+    "updated_at": "2026-12-01T14:10:41.211312Z",
+    "allow_skip": true,
+    "inner_id": 4,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 2,
+    "updated_by": null,
+    "comment_authors": []
+  },
+  {
+    "id": 82,
+    "annotations": [
+      {
+        "id": 82,
+        "completed_by": 1,
+        "result": [
+          {
+            "id": "box_0000",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 600,
+            "image_rotation": 0,
+            "value": {
+              "x": 12.886550000000002,
+              "y": 13.013699999999995,
+              "width": 70.1031,
+              "height": 63.698600000000006,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": true,
+        "created_at": "2026-12-01T14:10:41.218288Z",
+        "updated_at": "2026-12-01T14:10:41.218288Z",
+        "draft_created_at": null,
+        "lead_time": null,
+        "prediction": {},
+        "result_count": 0,
+        "unique_id": "8a1107c3-0603-4dff-bc8f-4cc889f9fb5d",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 82,
+        "project": 2,
+        "updated_by": null,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "image": "/data/local-files/?d=dataset/images/val/commons_149605825.jpg",
+      "split": "val",
+      "filename": "commons_149605825.jpg"
+    },
+    "meta": {},
+    "created_at": "2026-12-01T14:10:41.211312Z",
+    "updated_at": "2026-12-01T14:10:41.211312Z",
+    "allow_skip": true,
+    "inner_id": 5,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 2,
+    "updated_by": null,
+    "comment_authors": []
+  },
+  {
+    "id": 83,
+    "annotations": [
+      {
+        "id": 83,
+        "completed_by": 1,
+        "result": [
+          {
+            "id": "box_0000",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 600,
+            "image_rotation": 0,
+            "value": {
+              "x": 19.5876,
+              "y": 16.43835,
+              "width": 74.2268,
+              "height": 72.6027,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": true,
+        "created_at": "2026-12-01T14:10:41.218288Z",
+        "updated_at": "2026-12-01T14:10:41.218288Z",
+        "draft_created_at": null,
+        "lead_time": null,
+        "prediction": {},
+        "result_count": 0,
+        "unique_id": "59299467-9a77-440c-9162-eab8291f8b6a",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 83,
+        "project": 2,
+        "updated_by": null,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "image": "/data/local-files/?d=dataset/images/val/commons_152773875.jpg",
+      "split": "val",
+      "filename": "commons_152773875.jpg"
+    },
+    "meta": {},
+    "created_at": "2026-12-01T14:10:41.211312Z",
+    "updated_at": "2026-12-01T14:10:41.211312Z",
+    "allow_skip": true,
+    "inner_id": 6,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 2,
+    "updated_by": null,
+    "comment_authors": []
+  },
+  {
+    "id": 84,
+    "annotations": [
+      {
+        "id": 84,
+        "completed_by": 1,
+        "result": [
+          {
+            "id": "box_0000",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 487,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 22.41375,
+              "y": 8.3769,
+              "width": 53.4483,
+              "height": 76.96340000000001,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": true,
+        "created_at": "2026-12-01T14:10:41.218288Z",
+        "updated_at": "2026-12-01T14:10:41.218288Z",
+        "draft_created_at": null,
+        "lead_time": null,
+        "prediction": {},
+        "result_count": 0,
+        "unique_id": "682c50a0-a8a8-4a24-91b8-0c3d2b50e46d",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 84,
+        "project": 2,
+        "updated_by": null,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "image": "/data/local-files/?d=dataset/images/val/commons_152926622.jpg",
+      "split": "val",
+      "filename": "commons_152926622.jpg"
+    },
+    "meta": {},
+    "created_at": "2026-12-01T14:10:41.211312Z",
+    "updated_at": "2026-12-01T14:10:41.211312Z",
+    "allow_skip": true,
+    "inner_id": 7,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 2,
+    "updated_by": null,
+    "comment_authors": []
+  },
+  {
+    "id": 85,
+    "annotations": [
+      {
+        "id": 85,
+        "completed_by": 1,
+        "result": [
+          {
+            "id": "box_0000",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 600,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 31.46855,
+              "y": 14.136150000000002,
+              "width": 42.6573,
+              "height": 75.3927,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": true,
+        "created_at": "2026-12-01T14:10:41.218288Z",
+        "updated_at": "2026-12-01T14:10:41.218288Z",
+        "draft_created_at": null,
+        "lead_time": null,
+        "prediction": {},
+        "result_count": 0,
+        "unique_id": "70a81da4-c8ec-4ae5-a7e7-f8048767a897",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 85,
+        "project": 2,
+        "updated_by": null,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "image": "/data/local-files/?d=dataset/images/val/commons_153100518.jpg",
+      "split": "val",
+      "filename": "commons_153100518.jpg"
+    },
+    "meta": {},
+    "created_at": "2026-12-01T14:10:41.211312Z",
+    "updated_at": "2026-12-01T14:10:41.211312Z",
+    "allow_skip": true,
+    "inner_id": 8,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 2,
+    "updated_by": null,
+    "comment_authors": []
+  },
+  {
+    "id": 86,
+    "annotations": [
+      {
+        "id": 86,
+        "completed_by": 1,
+        "result": [
+          {
+            "id": "box_0000",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 600,
+            "image_rotation": 0,
+            "value": {
+              "x": 22.564799999999998,
+              "y": 80.77635,
+              "width": 4.1684,
+              "height": 8.8289,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          },
+          {
+            "id": "box_0001",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 600,
+            "image_rotation": 0,
+            "value": {
+              "x": 11.821950000000001,
+              "y": 76.05394999999999,
+              "width": 1.7916999999999998,
+              "height": 4.947900000000001,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          },
+          {
+            "id": "box_0002",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 600,
+            "image_rotation": 0,
+            "value": {
+              "x": 7.8597,
+              "y": 74.4172,
+              "width": 2.0408,
+              "height": 3.9337999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": true,
+        "created_at": "2026-12-01T14:10:41.218288Z",
+        "updated_at": "2026-12-01T14:10:41.218288Z",
+        "draft_created_at": null,
+        "lead_time": null,
+        "prediction": {},
+        "result_count": 0,
+        "unique_id": "8cd0f0c9-3fbb-452c-9256-06108b7766e6",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 86,
+        "project": 2,
+        "updated_by": null,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "image": "/data/local-files/?d=dataset/images/val/commons_174432864.jpg",
+      "split": "val",
+      "filename": "commons_174432864.jpg"
+    },
+    "meta": {},
+    "created_at": "2026-12-01T14:10:41.211312Z",
+    "updated_at": "2026-12-01T14:10:41.211312Z",
+    "allow_skip": true,
+    "inner_id": 9,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 2,
+    "updated_by": null,
+    "comment_authors": []
+  },
+  {
+    "id": 87,
+    "annotations": [
+      {
+        "id": 87,
+        "completed_by": 1,
+        "result": [
+          {
+            "id": "box_0000",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 528,
+            "image_rotation": 0,
+            "value": {
+              "x": 34.0302,
+              "y": 9.934550000000003,
+              "width": 31.929999999999996,
+              "height": 83.8631,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": true,
+        "created_at": "2026-12-01T14:10:41.218288Z",
+        "updated_at": "2026-12-01T14:10:41.218288Z",
+        "draft_created_at": null,
+        "lead_time": null,
+        "prediction": {},
+        "result_count": 0,
+        "unique_id": "947bb090-65a9-463e-982d-ec4530a7f5a6",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 87,
+        "project": 2,
+        "updated_by": null,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "image": "/data/local-files/?d=dataset/images/val/commons_196978215.jpg",
+      "split": "val",
+      "filename": "commons_196978215.jpg"
+    },
+    "meta": {},
+    "created_at": "2026-12-01T14:10:41.211312Z",
+    "updated_at": "2026-12-01T14:10:41.211312Z",
+    "allow_skip": true,
+    "inner_id": 10,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 2,
+    "updated_by": null,
+    "comment_authors": []
+  },
+  {
+    "id": 88,
+    "annotations": [
+      {
+        "id": 88,
+        "completed_by": 1,
+        "result": [
+          {
+            "id": "box_0000",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 600,
+            "image_rotation": 0,
+            "value": {
+              "x": 45.724349999999994,
+              "y": 45.4435,
+              "width": 16.5007,
+              "height": 26.305600000000002,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": true,
+        "created_at": "2026-12-01T14:10:41.218288Z",
+        "updated_at": "2026-12-01T14:10:41.218288Z",
+        "draft_created_at": null,
+        "lead_time": null,
+        "prediction": {},
+        "result_count": 0,
+        "unique_id": "5f008a6c-08c4-4bce-92ad-2e9be0968812",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 88,
+        "project": 2,
+        "updated_by": null,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "image": "/data/local-files/?d=dataset/images/val/commons_27479695.jpg",
+      "split": "val",
+      "filename": "commons_27479695.jpg"
+    },
+    "meta": {},
+    "created_at": "2026-12-01T14:10:41.211312Z",
+    "updated_at": "2026-12-01T14:10:41.211312Z",
+    "allow_skip": true,
+    "inner_id": 11,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 2,
+    "updated_by": null,
+    "comment_authors": []
+  },
+  {
+    "id": 89,
+    "annotations": [
+      {
+        "id": 89,
+        "completed_by": 1,
+        "result": [
+          {
+            "id": "box_0000",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 544,
+            "image_rotation": 0,
+            "value": {
+              "x": 34.3345,
+              "y": 82.61914999999999,
+              "width": 1.8368,
+              "height": 5.238099999999999,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          },
+          {
+            "id": "box_0001",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 544,
+            "image_rotation": 0,
+            "value": {
+              "x": 40.24855,
+              "y": 81.36565,
+              "width": 2.1425,
+              "height": 5.6487,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          },
+          {
+            "id": "box_0002",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 544,
+            "image_rotation": 0,
+            "value": {
+              "x": 5.2856,
+              "y": 82.16505000000001,
+              "width": 1.4200000000000002,
+              "height": 3.7191,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          },
+          {
+            "id": "box_0003",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 544,
+            "image_rotation": 0,
+            "value": {
+              "x": 17.44425,
+              "y": 81.76375,
+              "width": 1.8167,
+              "height": 5.2555,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          },
+          {
+            "id": "box_0004",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 544,
+            "image_rotation": 0,
+            "value": {
+              "x": 0.02655000000000001,
+              "y": 79.23320000000001,
+              "width": 1.4761,
+              "height": 6.797599999999999,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": true,
+        "created_at": "2026-12-01T14:10:41.218288Z",
+        "updated_at": "2026-12-01T14:10:41.218288Z",
+        "draft_created_at": null,
+        "lead_time": null,
+        "prediction": {},
+        "result_count": 0,
+        "unique_id": "b92042a6-af0d-4ddc-bedb-141fd2e46d58",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 89,
+        "project": 2,
+        "updated_by": null,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "image": "/data/local-files/?d=dataset/images/val/commons_41179678.jpg",
+      "split": "val",
+      "filename": "commons_41179678.jpg"
+    },
+    "meta": {},
+    "created_at": "2026-12-01T14:10:41.211312Z",
+    "updated_at": "2026-12-01T14:10:41.211312Z",
+    "allow_skip": true,
+    "inner_id": 12,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 2,
+    "updated_by": null,
+    "comment_authors": []
+  },
+  {
+    "id": 90,
+    "annotations": [
+      {
+        "id": 90,
+        "completed_by": 1,
+        "result": [
+          {
+            "id": "box_0000",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 533,
+            "image_rotation": 0,
+            "value": {
+              "x": 69.03415,
+              "y": 40.31405,
+              "width": 12.562499999999998,
+              "height": 35.4285,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          },
+          {
+            "id": "box_0001",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 533,
+            "image_rotation": 0,
+            "value": {
+              "x": 36.86485,
+              "y": 13.612249999999998,
+              "width": 7.4087,
+              "height": 17.729300000000002,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          },
+          {
+            "id": "box_0002",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 533,
+            "image_rotation": 0,
+            "value": {
+              "x": 80.2896,
+              "y": 24.27935,
+              "width": 10.196,
+              "height": 23.5747,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": true,
+        "created_at": "2026-12-01T14:10:41.218288Z",
+        "updated_at": "2026-12-01T14:10:41.218288Z",
+        "draft_created_at": null,
+        "lead_time": null,
+        "prediction": {},
+        "result_count": 0,
+        "unique_id": "a0cc54ec-5509-45d8-9d8f-f229abb96554",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 90,
+        "project": 2,
+        "updated_by": null,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "image": "/data/local-files/?d=dataset/images/val/commons_51067074.jpg",
+      "split": "val",
+      "filename": "commons_51067074.jpg"
+    },
+    "meta": {},
+    "created_at": "2026-12-01T14:10:41.211312Z",
+    "updated_at": "2026-12-01T14:10:41.211312Z",
+    "allow_skip": true,
+    "inner_id": 13,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 2,
+    "updated_by": null,
+    "comment_authors": []
+  },
+  {
+    "id": 91,
+    "annotations": [
+      {
+        "id": 91,
+        "completed_by": 1,
+        "result": [
+          {
+            "id": "box_0000",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 450,
+            "image_rotation": 0,
+            "value": {
+              "x": 16.04935,
+              "y": 62.999050000000004,
+              "width": 6.8495,
+              "height": 26.8523,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": true,
+        "created_at": "2026-12-01T14:10:41.218288Z",
+        "updated_at": "2026-12-01T14:10:41.218288Z",
+        "draft_created_at": null,
+        "lead_time": null,
+        "prediction": {},
+        "result_count": 0,
+        "unique_id": "ca1c3ded-3754-4ded-a018-59419c75973a",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 91,
+        "project": 2,
+        "updated_by": null,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "image": "/data/local-files/?d=dataset/images/val/commons_81366610.jpg",
+      "split": "val",
+      "filename": "commons_81366610.jpg"
+    },
+    "meta": {},
+    "created_at": "2026-12-01T14:10:41.211312Z",
+    "updated_at": "2026-12-01T14:10:41.211312Z",
+    "allow_skip": true,
+    "inner_id": 14,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 2,
+    "updated_by": null,
+    "comment_authors": []
+  },
+  {
+    "id": 92,
+    "annotations": [
+      {
+        "id": 92,
+        "completed_by": 1,
+        "result": [
+          {
+            "id": "box_0000",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 600,
+            "image_rotation": 0,
+            "value": {
+              "x": 75.86269999999999,
+              "y": 52.0985,
+              "width": 15.9798,
+              "height": 33.4868,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          },
+          {
+            "id": "box_0001",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 600,
+            "image_rotation": 0,
+            "value": {
+              "x": 6.6897,
+              "y": 46.106,
+              "width": 17.998,
+              "height": 34.249,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": true,
+        "created_at": "2026-12-01T14:10:41.218288Z",
+        "updated_at": "2026-12-01T14:10:41.218288Z",
+        "draft_created_at": null,
+        "lead_time": null,
+        "prediction": {},
+        "result_count": 0,
+        "unique_id": "2b987fdb-536c-4b2a-b940-07a99860a9f6",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 92,
+        "project": 2,
+        "updated_by": null,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "image": "/data/local-files/?d=dataset/images/val/commons_89801081.jpg",
+      "split": "val",
+      "filename": "commons_89801081.jpg"
+    },
+    "meta": {},
+    "created_at": "2026-12-01T14:10:41.211312Z",
+    "updated_at": "2026-12-01T14:10:41.211312Z",
+    "allow_skip": true,
+    "inner_id": 15,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 2,
+    "updated_by": null,
+    "comment_authors": []
+  },
+  {
+    "id": 93,
+    "annotations": [
+      {
+        "id": 93,
+        "completed_by": 1,
+        "result": [
+          {
+            "id": "box_0000",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 360,
+            "image_rotation": 0,
+            "value": {
+              "x": 90.5829,
+              "y": 74.75735,
+              "width": 4.8632,
+              "height": 25.114900000000002,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          },
+          {
+            "id": "box_0001",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 360,
+            "image_rotation": 0,
+            "value": {
+              "x": 95.49600000000001,
+              "y": 80.58479999999999,
+              "width": 4.504,
+              "height": 19.4152,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          },
+          {
+            "id": "box_0002",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 360,
+            "image_rotation": 0,
+            "value": {
+              "x": 88.10785,
+              "y": 71.61269999999999,
+              "width": 3.9265000000000003,
+              "height": 21.577199999999998,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          },
+          {
+            "id": "box_0003",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 360,
+            "image_rotation": 0,
+            "value": {
+              "x": 85.79085,
+              "y": 68.67800000000001,
+              "width": 4.3359000000000005,
+              "height": 18.374399999999998,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          },
+          {
+            "id": "box_0004",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 360,
+            "image_rotation": 0,
+            "value": {
+              "x": 84.06684999999999,
+              "y": 59.816199999999995,
+              "width": 1.7667,
+              "height": 8.8888,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          },
+          {
+            "id": "box_0005",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 360,
+            "image_rotation": 0,
+            "value": {
+              "x": 85.55154999999999,
+              "y": 61.869,
+              "width": 1.9432999999999998,
+              "height": 10.1104,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          },
+          {
+            "id": "box_0006",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 360,
+            "image_rotation": 0,
+            "value": {
+              "x": 85.58330000000001,
+              "y": 63.1128,
+              "width": 3.3958000000000004,
+              "height": 20.7668,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          },
+          {
+            "id": "box_0007",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 360,
+            "image_rotation": 0,
+            "value": {
+              "x": 84.7113,
+              "y": 61.0741,
+              "width": 1.5936,
+              "height": 9.3742,
+              "rotation": 0,
+              "rectanglelabels": [
+                "traffic_cone"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": true,
+        "created_at": "2026-12-01T14:10:41.218288Z",
+        "updated_at": "2026-12-01T14:10:41.218288Z",
+        "draft_created_at": null,
+        "lead_time": null,
+        "prediction": {},
+        "result_count": 0,
+        "unique_id": "21fefe63-278d-4a7b-9b51-1d88e85811c8",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 93,
+        "project": 2,
+        "updated_by": null,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "image": "/data/local-files/?d=dataset/images/val/commons_95837873.jpg",
+      "split": "val",
+      "filename": "commons_95837873.jpg"
+    },
+    "meta": {},
+    "created_at": "2026-12-01T14:10:41.211312Z",
+    "updated_at": "2026-12-01T14:10:41.211312Z",
+    "allow_skip": true,
+    "inner_id": 16,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 2,
+    "updated_by": null,
+    "comment_authors": []
+  }
+]

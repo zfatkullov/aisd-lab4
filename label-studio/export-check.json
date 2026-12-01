@@ -1,0 +1,17 @@
+{
+  "train": {
+    "images": 77,
+    "boxes": 206,
+    "max_coordinate_difference": 2.220446049250313e-16
+  },
+  "val": {
+    "images": 16,
+    "boxes": 33,
+    "max_coordinate_difference": 2.220446049250313e-16
+  },
+  "test": {
+    "images": 16,
+    "boxes": 83,
+    "max_coordinate_difference": 2.220446049250313e-16
+  }
+}

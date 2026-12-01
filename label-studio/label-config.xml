@@ -1,0 +1,1 @@
+<View><Image name="image" value="$image"/><RectangleLabels name="bbox" toName="image"><Label value="traffic_cone" background="#00A676" model_index="0"/></RectangleLabels></View>
