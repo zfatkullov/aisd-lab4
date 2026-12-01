@@ -1,7 +1,12 @@
 {
-  "mAP@50": 0.7817358246584767,
-  "precision": 0.9314103469016645,
-  "recall": 0.6544765274020963,
-  "mAP@50:95": 0.5066890181288646,
-  "weights": "best.pt"
+  "mAP@50": 0.89825708319808,
+  "precision": 0.9813509320610901,
+  "recall": 0.7831325301204819,
+  "mAP@50:95": 0.6766545708133632,
+  "weights": "best.pt",
+  "imgsz": 640,
+  "augment": true,
+  "validation_selected_confidence": 0.457,
+  "precision_at_selected_confidence": 0.971105731681805,
+  "recall_at_selected_confidence": 0.7831325301204819
 }

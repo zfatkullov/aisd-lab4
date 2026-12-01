@@ -7,3 +7,6 @@ runs/*
 !runs/train/
 runs/train/*
 !runs/train/results.csv
+!runs/highres/
+runs/highres/*
+!runs/highres/results.csv

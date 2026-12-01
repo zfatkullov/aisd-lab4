@@ -11,8 +11,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source")
     parser.add_argument("--weights", type=Path, default=ROOT / "best.pt")
-    parser.add_argument("--imgsz", type=int, default=416)
-    parser.add_argument("--conf", type=float, default=0.25)
+    parser.add_argument("--imgsz", type=int, default=640)
+    parser.add_argument("--conf", type=float, default=0.457)
+    parser.add_argument("--augment", action=argparse.BooleanOptionalAction, default=True)
     parser.add_argument("--device", default=None)
     parser.add_argument("--output", type=Path, default=ROOT / "predictions")
     args = parser.parse_args()
@@ -21,7 +22,7 @@ def main():
     output = args.output.resolve()
     model = YOLO(str(args.weights))
     for _ in model.predict(source=args.source, imgsz=args.imgsz, conf=args.conf,
-                           device=args.device, save=True, stream=True,
+                           device=args.device, augment=args.augment, save=True, stream=True,
                            project=str(output.parent), name=output.name, exist_ok=True):
         pass
     print(f"Predictions saved to {output}")

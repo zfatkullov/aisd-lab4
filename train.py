@@ -16,6 +16,12 @@ def main():
     parser.add_argument("--epochs", type=int, default=20)
     parser.add_argument("--imgsz", type=int, default=416)
     parser.add_argument("--batch", type=int, default=8)
+    parser.add_argument("--freeze", type=int, default=10)
+    parser.add_argument("--optimizer", default="auto")
+    parser.add_argument("--lr0", type=float, default=0.01)
+    parser.add_argument("--name", default="train")
+    parser.add_argument("--val-only-selection", action="store_true",
+                        help="Train and select weights on validation without evaluating the test set")
     parser.add_argument("--device", default=None, help="cpu, mps or CUDA device index")
     args = parser.parse_args()
     device = args.device
@@ -32,9 +38,13 @@ def main():
 
     model = YOLO(args.weights)
     model.train(data=str(data), epochs=args.epochs, imgsz=args.imgsz, batch=args.batch,
-                device=device, workers=0, seed=42, project=str(runs), name="train",
-                freeze=10, close_mosaic=5, plots=False, amp=False)
+                device=device, workers=0, seed=42, project=str(runs), name=args.name,
+                freeze=args.freeze, optimizer=args.optimizer, lr0=args.lr0,
+                close_mosaic=5, plots=False, amp=False)
     weights = Path(model.trainer.best)
+    if args.val_only_selection:
+        print(f"Selected weights: {weights}")
+        return
     metrics = YOLO(str(weights)).val(data=str(data), split="test", imgsz=args.imgsz,
                                     batch=args.batch, device=device, workers=0,
                                     project=str(runs), name="test", plots=False)

@@ -1,0 +1,95 @@
+{
+  "baseline_test": {
+    "mAP@50": 0.7817358246584767,
+    "precision": 0.9314103469016645,
+    "recall": 0.6544765274020963,
+    "mAP@50:95": 0.5066890181288646,
+    "weights": "baseline.pt",
+    "imgsz": 416,
+    "augment": false
+  },
+  "improved_test": {
+    "mAP@50": 0.89825708319808,
+    "precision": 0.9813509320610901,
+    "recall": 0.7831325301204819,
+    "mAP@50:95": 0.6766545708133632,
+    "weights": "best.pt",
+    "imgsz": 640,
+    "augment": true
+  },
+  "selected": "highres-augment-640",
+  "validation": {
+    "standard-416": {
+      "imgsz": 416,
+      "augment": false,
+      "mAP@50": 0.8233447390470272,
+      "precision": 0.817933856892699,
+      "recall": 0.8168593579731823,
+      "mAP@50:95": 0.49688461703277575,
+      "selected_conf": 0.42042042042042044,
+      "p_at_selected_conf": 0.7177045828443505,
+      "r_at_selected_conf": 0.8484848484848485,
+      "weights": "best.pt"
+    },
+    "augment-416": {
+      "imgsz": 416,
+      "augment": true,
+      "mAP@50": 0.8119559989838915,
+      "precision": 0.9066170826401366,
+      "recall": 0.6363636363636364,
+      "mAP@50:95": 0.49344595172621936,
+      "selected_conf": 0.6646646646646647,
+      "p_at_selected_conf": 0.7877864436757855,
+      "r_at_selected_conf": 0.7874566429507774,
+      "weights": "best.pt"
+    },
+    "highres-512": {
+      "imgsz": 512,
+      "augment": false,
+      "mAP@50": 0.9387255678849409,
+      "precision": 0.9515620537221297,
+      "recall": 0.8181818181818182,
+      "mAP@50:95": 0.6459136205512819,
+      "selected_conf": 0.16416416416416416,
+      "p_at_selected_conf": 0.7353537106498477,
+      "r_at_selected_conf": 0.9393939393939394,
+      "weights": "runs/highres/weights/best.pt"
+    },
+    "highres-640": {
+      "imgsz": 640,
+      "augment": false,
+      "mAP@50": 0.9206669217629528,
+      "precision": 0.9053918809985988,
+      "recall": 0.8701893530364649,
+      "mAP@50:95": 0.6184781303222888,
+      "selected_conf": 0.3383383383383383,
+      "p_at_selected_conf": 0.9057037681321254,
+      "r_at_selected_conf": 0.8787878787878788,
+      "weights": "runs/highres/weights/best.pt"
+    },
+    "highres-768": {
+      "imgsz": 768,
+      "augment": false,
+      "mAP@50": 0.8443662433045462,
+      "precision": 0.8238303002869862,
+      "recall": 0.7087891141395927,
+      "mAP@50:95": 0.5508740056013792,
+      "selected_conf": 0.3063063063063063,
+      "p_at_selected_conf": 0.7878607072093864,
+      "r_at_selected_conf": 0.7877961333900955,
+      "weights": "runs/highres/weights/best.pt"
+    },
+    "highres-augment-640": {
+      "imgsz": 640,
+      "augment": true,
+      "mAP@50": 0.9355088613404693,
+      "precision": 0.874302916017108,
+      "recall": 0.9090909090909091,
+      "mAP@50:95": 0.6349302850501349,
+      "selected_conf": 0.4574574574574575,
+      "p_at_selected_conf": 0.90902805561308,
+      "r_at_selected_conf": 0.9084204719940655,
+      "weights": "runs/highres/weights/best.pt"
+    }
+  }
+}
