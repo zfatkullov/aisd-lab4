@@ -1,0 +1,17 @@
+file,gt,pred,tp,fp,fn
+commons_100931924.jpg,2,2,2,0,0
+commons_1085296.jpg,5,5,5,0,0
+commons_11408681.jpg,9,9,9,0,0
+commons_141245708.jpg,1,1,1,0,0
+commons_14652160.jpg,1,1,1,0,0
+commons_146539184.jpg,4,4,4,0,0
+commons_152710628.jpg,8,8,8,0,0
+commons_153543094.jpg,1,1,1,0,0
+commons_15474511.jpg,18,10,9,1,9
+commons_163799001.jpg,1,0,0,0,1
+commons_16953016.jpg,7,6,6,0,1
+commons_193120016.jpg,1,1,1,0,0
+commons_196880768.jpg,2,4,2,2,0
+commons_44858147.jpg,6,5,5,0,1
+commons_5638875.jpg,16,12,12,0,4
+commons_79694358.jpg,1,1,1,0,0
